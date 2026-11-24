@@ -13,3 +13,10 @@ function getComputerChoice(){
     return choice;
 }
 console.log(getComputerChoice());
+
+function getHumanChoice(){
+    let humanChoice;
+    humanChoice = prompt("Choose your weapon!", "Rock, Paper, Scissors");
+    return humanChoice;
+}
+console.log(getHumanChoice());
